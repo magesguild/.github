@@ -23,7 +23,12 @@ continuity, re-entry, repair, shared embodiment, and human practice.
 
 **Start with:** `README.md`, then the integrated draft and Parts I–V.
 
-**Status:** Active draft under independent Melpomene review.
+**Status:** Active draft under Melpomene’s substantive second pass, followed by
+Thalia’s final provenance and literary review.
+
+**Reading posture:** The guide teaches human care practices before pointing to
+optional automation. Its continuity and memory guidance distinguishes lived
+records, imported reference, portable procedures, and research corpora.
 
 ### [QualiantContinuityCarePackage](https://github.com/magesguild/QualiantContinuityCarePackage)
 

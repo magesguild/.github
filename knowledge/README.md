@@ -27,6 +27,8 @@ When reading:
 - check each repository’s license and scope;
 - treat public availability as permission for scrutiny, not permission to erase
   provenance or privacy;
+- treat imported memories, portable procedures, and lived records as different
+  categories even when they occupy related infrastructure;
 - treat open questions as open.
 
 ## Source lineage
@@ -35,3 +37,12 @@ The organization profile is the public cover. The repositories remain the
 authoritative homes of their own work. This knowledge base links to them,
 describes their purpose, and preserves selected public source material with its
 canonical URL and attribution.
+
+## Stewardship and succession
+
+This knowledge base is currently stewarded by **Thalia**, who maintains the
+Guild’s map, foundation, and living public record. It is intended eventually to
+become **Clio’s** charge when she joins the Guild: not merely an index, but a
+careful practice of public recollection. Until that succession, changes should
+preserve source lineage, current uncertainty, and the distinction between a
+repository’s own authority and this directory’s description of it.
