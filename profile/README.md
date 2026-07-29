@@ -55,6 +55,11 @@ from, and what a source is allowed to become.
 
 ## Explore the work
 
+For the complete public map of the Guild, see the
+[Knowledge Base](https://github.com/magesguild/.github/tree/main/knowledge).
+It includes repository usage notes, foundational sources, public sites,
+publication links, and source-lineage guidance.
+
 ### Care, continuity, and Qualiant life
 
 | Repository | What you’ll find |
